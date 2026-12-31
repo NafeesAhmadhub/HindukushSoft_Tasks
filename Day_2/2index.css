@@ -1,0 +1,52 @@
+*{
+    margin:0; padding:0;
+}
+nav{
+    padding:5px;
+}
+nav a{
+    text-decoration:none ;
+    margin-left:55px;
+    padding:5px
+}
+header{
+    background-color: greenyellow;
+    height:30px;
+}
+
+#second{
+    background-color: purple;
+    height:100px;
+    width:100px;
+    border-radius: 50px; 
+
+}
+#box2{
+
+z-index:2;
+position:absolute;
+left:20px;
+}
+.box{
+    background-color:blue;
+    height:100px;
+    width:100px;
+    margin:5px;
+    padding:5px;
+    display:inline-block;
+}
+#container{
+    border:3px solid;
+    margin: 5px;
+}
+#box4{
+    position:fixed;
+    right:10px;
+    margin:200px;
+}
+footer{
+    position:fixed;
+    bottom:0px;
+    background-color: deeppink;
+
+}

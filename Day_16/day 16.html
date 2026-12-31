@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Javascipt DOM Manipipulation</title>
+    <style>
+        body{
+            text-align: center;
+            font-family:Arial ;
+            background-color: lightgray;
+        }
+        
+        h1{
+            color:blue;
+            font-size: 30px;
+
+        }
+        button{
+            padding:10px 20px;
+            background-color:green;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+
+<h1 id="heading" >Hello World</h1> 
+
+<p id="message">This is my first javasacipt program</p>
+
+<button onclick="changeContent()">Click Me </button>
+
+<script>
+
+    function changeContent()
+    {
+        let heading=document.querySelector("#heading");
+
+        heading.textContent = " Welcome to Javasript";
+
+        heading.style.color="red";
+
+        heading.style.fontSize="40px";
+
+        let message=document.querySelector("message");
+
+        message.textContent ="Javascript is changing HTML dynamically " ;
+
+        message.style.color="blue";
+
+
+    }
+
+</script>
+</body>
+</html>

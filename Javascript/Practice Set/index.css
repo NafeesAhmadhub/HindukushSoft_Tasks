@@ -1,0 +1,16 @@
+.bag-button{
+    border:none;
+    border-radius:15px;
+    background-color: aqua;
+    padding:5px 10px;
+    margin:5px 10px;
+
+}
+
+.wish-button{
+    border:2px solid black;
+    padding:5px 45px;
+    border-radius: 10px;
+    text-transform:uppercase;
+
+}

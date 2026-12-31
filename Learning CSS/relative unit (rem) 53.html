@@ -1,0 +1,50 @@
+<!--CSS mei  rem ka mtlb Root EM hai 
+ye humein html ke root elemnt ke font size ke according apne size calculate krta hai
+example
+agar html ka font size 16ox hai 
+.1rem=16px
+.2rem =32px
+.3rem=48px
+.4rem=64px
+-->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    
+    <title>Relative Units em</title>
+</head>
+<style>
+*{
+    font-size: 30px;
+}
+
+
+    #first{
+        height:200px;
+        width:200px;
+        background-color:brown;
+        font-size:20px ;
+    }
+     #second{
+        height:50%;
+        width: 50%;
+        background-color:blue;
+        font-size:2rem;
+    }
+</style>
+<body>
+    <div id="first">
+        first div
+         <div id="second">
+        second div
+        </div>
+    </div>
+
+    
+</body>
+</html>

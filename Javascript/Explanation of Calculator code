@@ -1,0 +1,63 @@
+`<html>` browser ko batata hai ke hum html V use krrhe hai
+
+<head> html document ka starting tag hai .  
+
+    <title>  browser tab ka title set krta hai . 
+
+ <style> CSS code likhne ke lei use hota hai.
+ 
+ <body> web page ka visible content rakhte hai . 
+
+
+ <div> calaculator ke tamam content ko ek contaienr mai rakhta  hai 
+    
+ <h2>  calcuulator ki heading show krta  hai .  
+    
+<input>  user se number input lene kei lei use hota hai.
+
+<button> mathematical operation ka button bnata hai.
+
+    <h3> result display kerta hai 
+
+<script> javascript code likhne ke lei use hota hai 
+    
+    
+
+**CSS EXPLANATION**
+
+background-color: background ka color change krta hai 
+
+text-align:text ko centre kerta hai.
+
+width:element ka width set kerta hai . 
+
+Margin: element ke bahar space deta hai.
+
+border-radius :corner ko round kerta hai.
+
+cursor:pointer=Button per mouse le jane se pointer show kerta hai .  
+
+
+
+**Javascript Code Explantion **
+
+1.  function calculate(operator) ;
+Ye function mathematical calculation perform kerta hai .Operator batata hai ke user ne konsa button press kiya hai .  
+
+2.GetElementById(): 
+
+document.getElementById("num1").value 
+ye html elemnet ko uski ID se selct kerta hai aur user ka entered number leta hai.
+
+3. Number()
+input value ko number mai convert kerta hai taake mathematical calculation ho sake 
+
+4.If else-condition;
+if else conditions check kerta hai ke user ne konsa operation select kia hai.
+Addition,subtraction,multipication,division
+
+5.Inner HTML: 
+inner html calculation ka final result web page per display kerta hai.
+
+6.Oneclick event 
+oneclick button click hone per calculate function ko execute kerta hai. 

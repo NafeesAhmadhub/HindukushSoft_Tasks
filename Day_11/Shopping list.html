@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Shopping List</title>
+</head>
+<body>
+    <h1>My Shopping List</h1>
+
+    <ul id="Shopping list"></ul>
+    
+    <script>
+        let Shopping =["Milk","Bread","Eggs","Flour","Rice"];
+
+        let list=document.getElementById("Shopping list");
+
+        for(let i=0;i<Shopping.length;i++)
+    {
+list.innerHTML +="<li>" + Shopping[i] +"</li>";
+        }
+    </script>
+    
+</body>
+</html>

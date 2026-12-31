@@ -1,0 +1,15 @@
+1. HTML Code Explanation
+
+HTML is used to create the structure of the webpage.
+
+ <nav>: Creates the navigation bar.
+ <h2>: Displays the website logo/name.
+<div> class="nav-links">`: Groups all navigation links.
+ <a>: Creates links like Home, About, Services and Contact.
+ <section>`: Creates the card section.
+ <div class="card">`: Creates individual cards.
+ <h2>: Displays the card title (HTML, CSS, JavaScript).
+ <p>: Displays a short description.
+`<button>: Creates a Read More button.
+ <link>`: Connects the external CSS file.
+

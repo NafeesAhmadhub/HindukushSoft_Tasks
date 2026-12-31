@@ -1,0 +1,39 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+
+header {
+    background-color:blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.container {
+    display: flex;
+    min-height: 500px;
+}
+
+
+.sidebar {
+    width:20%;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+
+.content {
+    width: 75%;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+
+header {
+    position: relative;
+}

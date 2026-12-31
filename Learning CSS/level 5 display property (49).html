@@ -1,0 +1,84 @@
+ <!--display property 
+ WHAT IS DISPLAY PEOPERTY:tHE CSS display property controls how an html elements appears and behave on a webpage 
+ urdu:
+ display property ka kaam ye decide krna hai ke html elemnt web page par kistarah nazar ayega aur kitni jagah lega 
+ 
+ for example:element new line me show hoga 
+ element same line me show hoga 
+ elemment hide ho jayeaga 
+ elemmnet ek row ya coloumn me arrange hoga 
+ 
+ Types of display property:
+ display:block
+ element new line se start hota hai
+ available width ki poori jagah leta hai
+ example:div{
+ display:block;
+ }
+ 
+ 2.display:INline:
+ element same line me show hota hai
+ sirf utni width leta hai jitini content ko zarooorat ho 
+ <span>,<a>
+    example:display:inline;
+
+3.display inline-block;
+element same line me show hota hai
+is par width aur hight bhi apply krskte hai
+div{
+display:inline-block;
+width:100px;
+height:100px;
+}
+
+4.display:flex;
+elekmnt ko easily row ya coloumn me arange kne keli istimal hota hai
+layout bnanae me helpful hai
+div
+{
+display:flex;
+}
+
+5.display:none;
+element webpage se completely hide hojati hai 
+uski jagah bhi khatam ho jati hai 
+
+
+6.
+dispalay :grid;
+element ko row aur coloumn me arrange krta hai 
+website ka layout baane me helpful hai
+
+example;
+div{
+display:grid;
+}
+
+
+ -->
+ 
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    
+    <title>Display property</title>
+ </head>
+ <style>
+    *{
+        margin:0; padding:0 ;
+    }
+    .box{
+        height:80px;
+        width:80px;
+        background-color:chartreuse;
+
+        display: inline-block;
+
+    }
+ </style>
+ <body>
+    <div id="box1" class="box">first box </div>
+    <div id="box1" class="box">second box </div>
+    
+ </body>
+ </html>

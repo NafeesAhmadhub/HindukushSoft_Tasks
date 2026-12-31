@@ -1,0 +1,9 @@
+Sir, is program mein maine "HTML, CSS aur JavaScript" use ki hai. HTML se maine ek container banaya hai, jisme heading, message aur five buttons hain. CSS ki madad se maine buttons ko different colors diye hain aur container ko design kiya hai.
+
+JavaScript mein maine `changeColor()` naam ka function banaya hai. Jab hum Red, Blue, Green ya Purple button par click karte hain, to `onclick` ke through ye function execute hota hai aur `document.body.style.backgroundColor` se poore page ka background change ho jata hai.
+
+Iske ilawa, `getElementById()` ki madad se heading aur message ko bhi dynamically change kiya hai. `toUpperCase()` color ke naam ko capital letters mein convert karta hai.
+
+Aakhir mein, "Reset button" page ka background, heading aur message dobara default condition mein le aata hai.
+
+Is program ka main purpose ye hai ke hum JavaScript aur DOM ki madad se user ke click karne par webpage ka background aur text dynamically change kar sakte hain.

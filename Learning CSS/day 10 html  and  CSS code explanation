@@ -1,0 +1,41 @@
+<header> create the top section containing the website name and navigation link
+
+<nav> provides links such as a home,about ,skills and contact
+
+<section> divides the website into different sections 
+ 
+<h1> and <h2> dislays main and sub-headings 
+    
+    <p> used for paragraph
+
+<div >group related elemnt together 
+    
+ <footer> creates the bottom section of the website . 
+    
+ <link> connects the external CSS file with html.  
+
+
+
+
+ CSS CODE EXPLANATION
+
+ CSS is used to design the website make it responsive 
+
+margin and padding: control spacing around elements 
+
+back-ground color: sets the background color.
+
+display:flex= arrange elements using flexbox 
+
+align-items: align elements vertically.
+
+flex-wrap: Move elements the to the next line when space is limited
+
+border-radius : makes the corner rounded 
+
+@media: makes the website responsive on mobile and tablet screens . 
+
+flex-direction coloumn: arrange elements vertically on smaller screens.
+
+
+

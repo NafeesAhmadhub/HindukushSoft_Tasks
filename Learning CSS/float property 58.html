@@ -1,0 +1,45 @@
+<!--
+Float Property:css mein property kisi elemnnt ko left ya right side per move krne lei use hoti hai take doosra content uske andar a ske  
+simple words mein
+image krte hai ek image hai aur udke right side side per text llikhna hai 
+normal coditon mein image aur text alag alg lines me askte hai lekin float use krne se text kr around flow krta hai
+
+float ki 3 common values 
+float:left element left side per chala jata hai
+ florat :right:elementright side per chahla jata hai 
+ float none:element normal position per rehta ha 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Float property</title>
+    <style>
+.Parent{
+    width:200px;
+    height:200px;
+    background-color: orangered;
+    border:3px solid;
+    
+
+    float:left;
+}
+.Child{
+    background-color: blueviolet;
+    border: 3px solid black;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="Parent">
+        Parent
+    </div>
+    <div class="Child">
+        This is a text,float property allows text to appear beside the box 
+        The text will continue below the box will continue below the box when the available space ends 
+        This is just random box
+    </div>
+</body>
+</html>

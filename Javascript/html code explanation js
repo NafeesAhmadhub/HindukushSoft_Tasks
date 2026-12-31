@@ -1,0 +1,34 @@
+Shopping List Program Ki Wazahat
+
+Introduction:
+
+Ye program HTML aur JavaScript ki madad se banaya gaya hai. Is program ka maqsad webpage par shopping items ki list automatically display karna hai.
+
+. HTML Structure:
+
+Sab se pehle hum `<!DOCTYPE html>` use karte hain jo browser ko batata hai ke ye HTML5 document hai. `<html>`, `<head>` aur `<body>` tags webpage ka basic structure banate hain.
+
+ Heading:
+
+Hum `<h1>` tag use karte hain jis mein "My Shopping List" likha hota hai. Ye webpage par heading show karta hai.
+
+3. Unordered List:
+
+Hum `<ul>` tag use karke ek khaali list banate hain. Is list ko `Shopping list` naam ki ID dete hain taake JavaScript isay easily select kar sake.
+
+ JavaScript Array:
+
+Hum `let` keyword ki madad se `Shopping` naam ka array banate hain. Is array mein 5 items hain: Milk, Bread, Eggs, Flour aur Rice.
+
+ getElementById():
+
+Hum `document.getElementById("Shopping list")` use karte hain. Iska kaam HTML mein shopping list ko uski ID ki madad se select karna aur `list` variable mein store karna hai.
+
+ For Loop:
+
+Hum `for` loop use karte hain taake array ke tamam items ko ek ek karke access kar saken. Ye loop index 0 se start hota hai aur tamam 5 items par execute hota hai.
+
+7. innerHTML:
+
+Hum "list.innerHTML +=" use karte hain jo har shopping item ko HTML ke `<li>` tag ke andar add karta hai. `+=` ka matlab hai ke pehle se mojood items ko remove kiye baghair naya item add karna.
+

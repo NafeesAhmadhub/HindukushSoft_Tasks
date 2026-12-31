@@ -1,0 +1,18 @@
+"Sir, maine HTML, CSS aur JavaScript ki madad se ek professional calculator develop kiya hai.
+
+HTML mein maine calculator ka container, display screen aur mathematical buttons create kiye hain.
+
+CSS mein maine Flexbox aur Grid layout use kiya hai. RGB color values, padding, border-radius aur different button colors se calculator ko professional design diya hai.
+
+JavaScript mein maine variables aur five functions use kiye hain:
+1. inputNumber() – Numbers aur decimal enter karne ke liye.
+2. chooseOperator() – Mathematical operator select karne ke liye.
+3. calculate() – Calculation perform karne ke liye.
+4. clearAll() – Calculator reset karne ke liye.
+5. deleteLast() – Last entered digit delete karne ke liye.
+Maine switch statement ki madad se addition, subtraction, multiplication aur division implement ki hai.
+
+Iske ilawa getElementById() se display select ki hai aur Number() aur String() se data conversion ki hai.
+
+Finally, sir, mera calculator decimal calculations support karta hai aur division by zero ko bhi handle karta hai."
+

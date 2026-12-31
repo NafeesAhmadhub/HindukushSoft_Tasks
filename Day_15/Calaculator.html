@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Professional Calculator</title>
+
+    <style>
+        body {
+            background: rgb(226, 232, 240);
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .calculator {
+            background: rgb(30, 41, 59);
+            width: 300px;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        #display {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 20px;
+            margin-bottom: 15px;
+            font-size: 28px;
+            text-align: right;
+            border: none;
+            border-radius: 8px;
+            background: rgb(248, 250, 252);
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            padding: 18px 5px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: rgb(51, 65, 85);
+            color: white;
+        }
+
+        button:hover {
+            background: rgb(71, 85, 105);
+        }
+
+        .operator {
+            background: rgb(37, 99, 235);
+        }
+
+        .clear {
+            background: rgb(220, 38, 38);
+        }
+
+        .equal {
+            background: rgb(22, 163, 74);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <input type="text" id="display" value="0" readonly>
+
+        <div class="buttons">
+
+            <button class="clear" onclick="clearAll()">C</button>
+            <button onclick="deleteLast()">⌫</button>
+            <button class="operator" onclick="chooseOperator('/')">÷</button>
+            <button class="operator" onclick="chooseOperator('*')">×</button>
+
+            <button onclick="inputNumber('7')">7</button>
+            <button onclick="inputNumber('8')">8</button>
+            <button onclick="inputNumber('9')">9</button>
+            <button class="operator" onclick="chooseOperator('-')">−</button>
+
+            <button onclick="inputNumber('4')">4</button>
+            <button onclick="inputNumber('5')">5</button>
+            <button onclick="inputNumber('6')">6</button>
+            <button class="operator" onclick="chooseOperator('+')">+</button>
+
+            <button onclick="inputNumber('1')">1</button>
+            <button onclick="inputNumber('2')">2</button>
+            <button onclick="inputNumber('3')">3</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+            <button onclick="inputNumber('0')">0</button>
+            <button onclick="inputNumber('.')">.</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        let display = document.getElementById("display");
+
+        let firstNumber = null;
+        let operator = null;
+        let waiting = false;
+
+        function inputNumber(number) {
+
+            if (waiting) {
+                display.value = number === "." ? "0." : number;
+                waiting = false;
+            }
+            else if (number === "." && display.value.includes(".")) {
+                return;
+            }
+            else {
+                display.value =
+                    display.value === "0" && number !== "."
+                    ? number : display.value + number;
+            }
+        }
+
+        function chooseOperator(op) {
+
+            if (firstNumber === null) {
+                firstNumber = Number(display.value);
+            }
+            else if (!waiting) {
+                calculate();
+                firstNumber = Number(display.value);
+            }
+
+            operator = op;
+            waiting = true;
+        }
+
+        function calculate() {
+
+            if (operator === null || waiting) return;
+
+            let secondNumber = Number(display.value);
+            let result;
+
+            switch (operator) {
+
+                case "+":
+                    result = firstNumber + secondNumber;
+                    break;
+
+                case "-":
+                    result = firstNumber - secondNumber;
+                    break;
+
+                case "*":
+                    result = firstNumber * secondNumber;
+                    break;
+
+                case "/":
+                    if (secondNumber === 0) {
+                        display.value = "Cannot divide by 0";
+                        firstNumber = null;
+                        operator = null;
+                        waiting = true;
+                        return;
+                    }
+
+                    result = firstNumber / secondNumber;
+                    break;
+            }
+
+            display.value = String(Number(result.toPrecision(10)));
+
+            firstNumber = null;
+            operator = null;
+            waiting = true;
+        }
+
+        function clearAll() {
+            display.value = "0";
+            firstNumber = null;
+            operator = null;
+            waiting = false;
+        }
+
+        function deleteLast() {
+            if (waiting) return;
+
+            display.value = display.value.length > 1
+                ? display.value.slice(0, -1) : "0";
+        }
+
+    </script>
+
+</body>
+</html>

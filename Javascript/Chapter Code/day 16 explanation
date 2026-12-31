@@ -1,0 +1,17 @@
+Sir maine is progrm mei javascript ki madad se html elemnt ko selct krna aur unke text aur styles ko 
+
+dynamically change kerna seekha hai .
+
+Sab se pehle maiene html mei ke heading,ek paraagrph aur ek button create kiya hai 
+
+USke baad CSS ke madad se web page ko design kiya hai ,jaise backgorund-color,font, size ki stylling.
+
+phir javasacipt mein  changecontnet() name ka function bnaya hai.
+
+jub user button per click kerta hai to oneclick event ke zariye ye function excute hota hai . 
+
+Function ke andar meine documen,querySelector() i madad se heading aur paragraph ko unki id ke zariye
+selct kiya hai. 
+
+Uske baad textcontent ke madad se unka text change kiya hai aur style property se text-color,background-color,aur font 
+size change kiya hai .

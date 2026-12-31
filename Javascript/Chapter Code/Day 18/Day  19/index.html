@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>User Profile Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>User Profile Manager</h1>
+            <p>Manage your personal preferences</p>
+        </header>
+
+        <section class="profile-card">
+
+            <h2>Personal Information</h2>
+
+            <label for="userName">Your Name</label>
+
+            <input
+                type="text"
+                id="userName"
+                placeholder="Enter your name"
+            >
+
+            <label for="theme">Select Theme</label>
+
+            <select id="theme">
+                <option value="light">Light Mode</option>
+                <option value="dark">Dark Mode</option>
+            </select>
+
+            <button id="saveBtn">Save Preferences</button>
+
+            <button id="clearBtn" class="clear-btn">
+                Clear Saved Data
+            </button>
+
+        </section>
+
+        <section class="result-card">
+
+            <h2>Saved Profile</h2>
+
+            <p id="displayName">Name: Not saved</p>
+
+            <p id="displayTheme">Theme: Not saved</p>
+
+            <p id="status">Your information will appear here.</p>
+
+        </section>
+
+        <footer>
+            <p>© 2026 User Profile Manager</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

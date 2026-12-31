@@ -1,0 +1,70 @@
+Simple Calculator Using HTML, CSS and JavaScript
+
+Is program mein mene ek simple calculator bnaya hain jo Addition, Subtraction, Multiplication aur Division perform karta hai.
+
+ HTML Explanation
+
+HTML calculator ka basic structure banata hai.
+
+ `<title>` – Browser tab ka title set karta hai.
+`<style>` – CSS code likhne ke liye use hota hai.
+ `<body>` – Webpage ka visible content rakhta hai.
+ `<div>` – Calculator ke tamam elements ko ek container mein rakhta hai.
+ `<h2>` – Calculator ki heading show karta hai.
+ `<input>` – User se numbers enter karwata hai.
+ `<button>` – Mathematical operations ke buttons banata hai.
+ `<h3>` – Result display karne ke liye use hota hai.
+ `<script>` – JavaScript code likhne ke liye use hota hai.
+
+ 2. CSS Explanation
+
+CSS calculator ko design aur attractive banata hai.
+
+ `text-align: center;` – Text ko center karta hai.
+`font-family: Arial;` – Text ka font change karta hai.
+ `background-color` – Background ka colour set karta hai.
+ `width: 300px;` – Calculator ki width set karta hai.
+ `margin: 50px auto;` – Calculator ko center mein rakhta hai.
+`padding: 20px;` – Element ke andar space deta hai.
+ `border-radius: 10px;` – Corners ko round karta hai.
+`cursor: pointer;` – Button par pointer show karta hai.
+
+3. JavaScript Explanation
+
+JavaScript calculator mein mathematical operations perform karta hai.
+
+1.
+
+`function calculate(operator)`
+
+Function calculation perform karta hai. Operator batata hai ke user ne konsa operation select kiya hai.
+
+2.
+
+`Number()`
+
+Input ki value ko number mein convert karta hai taa-ke mathematical calculation ho sake.
+
+3. 
+`document.getElementById("num1").value`
+
+HTML element ko uski ID se find karta hai aur user ka entered number leta hai
+4.
+
+If-else check karta hai ke user ne konsa mathematical operation select kiya hai.
+
+- `+` Addition
+- `-` Subtraction
+- `*` Multiplication
+- `/` Division
+5
+
+`onclick="calculate('+')"`
+Jab user button par click karta hai to calculate function execute hota hai.
+
+6.
+
+`innerHTML`
+
+Calculation ka final result webpage par display karta hai.
+

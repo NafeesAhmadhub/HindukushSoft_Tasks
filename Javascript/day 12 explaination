@@ -1,0 +1,11 @@
+ap class mein sir ko is tarah explain kar sakte hain:
+
+"Sir, this is a simple Voting Eligibility System made using HTML and JavaScript.
+
+Is program mein humne sab se pehle ek input box create kiya hai jahan user apni age enter karta hai. Uske baad humne ek button create kiya hai.
+
+Jab user button par click karta hai to onclick event ke through hamara checkVoting() function execute hota hai.
+
+Is function mein hum getElementById() ki madad se user ki age get karte hain. Phir hum if-else condition use karte hain.
+
+Agar age 18 ya us se zyada ho to user eligible show hota hai, warna user not eligible show hota hai."

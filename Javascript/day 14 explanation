@@ -1,0 +1,12 @@
+"Sir,this is my first javascript program .
+
+IS program mai maine HTML aur javascript use ki hai .HTML mai My Information ki heading bnaye hai aur javascipt file ko HTML ke sath 
+connect kia hai.
+
+javascript mai maine let keyword ki madad se three variables create kia hai.name,age aur country .
+
+Name variable mai maine Nafees ,age mein 20 ,aur country mai Pakistan store kia hai .
+
+Uske baad maine console.log() method use kia hai jo browser ke console mai output disply krta hai .
+
+Last mai Console mein mera name ,age aur country display hojata hai.

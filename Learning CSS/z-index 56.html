@@ -1,0 +1,71 @@
+<!--
+Z-index
+jab hum css mein multiple elemnts (div) ko ek doosre ke uper rakhte hai to question hota hai ke 
+kasuna div sab se uper nazar ayega aur kaunsa neeche 
+yeh decide krne ke lei hum z index property ka istiml krte hai 
+
+definition:z index is a property that control the stacking order of elements .it decides which element appear infront of another.
+
+real life example:socho tumahre pass 3 books hai 
+book <A>
+bOOK</B>
+BOOK c 
+CSS mein bilkul aisa hi hota hai 
+z-index 1
+z-index 2
+z-index 3
+jis elemnet ka ziayada index h0ga woh dusre elelmnt ke uper a saktha hai
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Z-index</title>
+</head>
+<style>
+.box1{
+    background-color: darkgoldenrod;
+    height:200px;
+    width:200px;
+    position:absolute;
+    top :30px;
+    left:30px;
+
+}
+
+.box2{
+    background-color: green;
+    height:200px;
+    width:200px;
+    position:absolute;
+    top :50px;
+    left:50px;
+    z-index: 1;
+}
+.box2{
+    background-color: darkgoldenrod;
+    height:200px;
+    width:200px;
+    position:absolute;
+    top :60px;
+    left:60px;
+    z-index: 40;
+}
+.box3{
+    background-color: darkgoldenrod;
+    height:200px;
+    width:200px;
+    position:absolute;
+    top :80px;
+    left:80px;
+    z-index:60 ;
+}
+
+</style>
+<body>
+<div class="box1">box 1</div>
+<div class="box2">box 2</div>
+<div class="box3">box 3</div>
+    
+</body>
+</html>

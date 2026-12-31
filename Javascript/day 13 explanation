@@ -1,0 +1,23 @@
+
+Expected Output
+
+ *Welcome to My Website*
+
+Enter your name below:
+
+Greet Me
+
+Code Explanation 
+
+1. `function greetUser()` – Ye aik function hai jo greeting message display karta hai.
+
+2. `getElementById("username")` – Ye HTML se name wale input box ko select karta hai.
+
+3. `.value` – User ke enter kiye huay name ko hasil karta hai.
+
+4. `getElementById("message")` – Webpage par greeting ke liye banaye gaye heading ko select karta hai.
+
+5. `innerHTML` – Greeting message ko webpage par display karta hai.
+
+6. `onclick="greetUser()` – Jab user button par click karta hai to function execute hota hai.
+

@@ -1,0 +1,54 @@
+<!--viewport kia hota hai 
+viewport se muraad browser ka woh visibe screen hain jahan website nazar ati hai 
+Example:jab ap mobile per website open krte hain to mobile screen ka visible area viewport hota hai
+
+2.VW(viewport width)
+vw ka matlab hai viewport width 
+yani broweser ka total visible widthka percentage 
+.1VW=screen width ka 1%
+.50vw=screen width ka 50%
+.100vw=screen width ka 50%
+
+example:agar screen width 1000px hai 
+50vw=500px
+
+3.VH(viewport height)
+yani browser ki total visible height ka total percentage
+
+.1vh=screen height ka 1%
+.50vh=screen height ka 50%
+.100vh=screen height ka 100%
+Example:agar screen height 800px hai
+50vh=400px
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+            margin:0;padding:0;
+        }
+        #first{
+            
+            background-color: coral;
+            height:50vh;
+            width:50vw;
+
+        }
+
+         #second{
+            
+            background-color:gold;
+            height:50vh;
+            width:50vw;
+
+        }
+    </style>
+    <title>viewport</title>
+</head>
+<body>
+
+    <div id="first">first div</div>
+    <div id="second">second div</div>
+</body>
+</html>

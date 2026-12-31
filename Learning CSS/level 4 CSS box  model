@@ -1,0 +1,53 @@
+What is css box model?
+Box model css  ka important concept hai iska matlab hai ke html ke har element browser me ek box box ki tarah hota hai ,
+for example: agar hum html mein ek <div> bnate hai ,to browser use box box ki tarah display krata hai 
+
+    Box Model ka 4 important components hai 
+content,padding,margin and bordrer
+
+1)Core concept
+the css box model describes how every html element is displyed as a rectengular box.
+In Urdu: CSS mein har html element ko ek dabba (box)ki tarah smja jata hai.is dabbe maein text image,aur uske adar aur bahar ki space shamail hoti hai
+for example:Ap ek div bnate hai aur usmein likhte hain hello world .ye div browser mein ek box ki taarh nazar ata hain
+
+
+2.Component
+content:add text ya image
+Padding:Content ke andar ka space
+border :Box ki boundry 
+MARGIN:BOX KE bahar ka space
+
+3)
+MARGIN:
+Margin is the space outside an elemnts border
+in urdu:margin ka matlb hai ke ek box aur doosre boxx ke darmiyan bahar wali jagah ya faasla
+Example:Agar do div boxes hain aur unke darmiyan 20px ka faasla hain to ye margin hain 
+ 
+div{
+    margin:20px;
+}
+yahan 20 px ke baahar space create hoga
+
+  
+
+4)
+Padding:
+padding is the space between the content (text ya image )
+aur borer ke darmiyan andar wali khali jagah 
+exmple:agar ek box mein Hello likha hai aur uske charoon taraf andar ki taraf space hai to ye padding hai 
+
+Example
+DIV{
+    padding:20px:
+
+}
+ yahan 20px content aur border ke darmiyan space create hoga 
+
+
+ 5)Content:
+ Content is the actual text .image or other information inside an html elemnt 
+ Example:
+ <div>
+    Hello world
+ </div>
+ yahan hello world hamara content hai

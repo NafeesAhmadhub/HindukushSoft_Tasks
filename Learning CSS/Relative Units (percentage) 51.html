@@ -1,0 +1,68 @@
+<!--
+css mein relative units aik aisi measurment hai jo kisi doosri chez ke size ke according apni size change krti hai
+for example:farz kro hamare pass ek parent div hai jiski width 200px hai abb uske andaar child div ki width 50% hai 
+toc hild div ki width hogi
+50%of 200px=100px;
+ main purpose of relative units 
+ 1)websites ko responsive bnanana
+ 2)differnt sizez ke according elelment adjust krna 
+ 3)text aur boxes ke sizes flexible krna 
+ 4)Mobile ,tabelt,aur computer per beeter layout banana
+
+ important realtive units 
+ UNIT     meaning
+ %          percentage
+
+ em         perent element ke font size ke according
+
+rem         root elemnt ke font size ke according 
+
+vw          viewport width ka 1%
+ 
+vh         view port height ka 1%
+
+
+
+
+
+Relative Unit:sized relative to the parent elemnts font size
+scalability:facilitates easy scaling of elemnts for resposive deisgn
+Font Sizing:commonly used for setting font size adaptively. 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Relative Units percentage</title>
+    <style>
+
+
+
+    *{
+        margin:0;padding:0;
+    }
+
+    #first{
+        height:100px;
+        width:200px;
+        background-color:yellow;
+    }
+    #second{
+        height:60%;
+        width:50%;
+        background-color:red;
+
+    }
+    </style>
+
+</head>
+<body>
+    <div id="first">
+        First div  
+        <div id="second">
+            Second div
+        </div>
+    </div>
+</body>
+</html>

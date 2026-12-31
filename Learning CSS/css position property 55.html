@@ -1,0 +1,107 @@
+<!--
+css mein position property ka use html elemnts ki position control krne kelie use hota hai
+yani hum decide krskte hai ke websiite per koi image text div ya button kaha show hona chahei 
+
+There are five position 
+Static
+relative 
+absoulte
+fixed 
+sticky
+
+1)Static position
+static ka matlb hai default position
+iska matlb hai html elemnt apni normal position per show hote hain
+
+agar ap ksi div ko positon nahi dete to brower automatically uski postion static rakhti hai
+
+
+2)Relativ positon
+relative postion me elemnt appne origianal position ke according move hota hai
+yani element apni original position se left,right,top,ya buttom ki taraf move krta hai
+3)AABSOLUTE position
+absolute position mmein element apne nearest positioned ke according positon leta hai
+yani hum ksi elemment ko uske parent ke andar apni marzi ki jagah per rak sakte hai
+
+example:
+soch haamre pass ek bara yellow box hai  iske andar ek chota yeloww box hai
+ap chahte hai le red box yellow box ke top right corner me show ho
+islei hum absolute use krenge 
+
+4)fixed position 
+fixed position mein elmnt viewpost(browser screen) ke according fixed rehti hai yani jub hum webpage scroll krte hai to fixed element apnei jaga per hi rehti hai
+
+5)Sticky position (bonus) :sticky postion fixed aur
+ relative ka fixed combination smj skte hai 
+
+ elemnt pehele normal; posiiton per rehi hai lekin scrolling ke waqt spceified point per ponch kr sticky hojata hai 
+
+ example:
+ #first{
+    position:sticky;
+    top:0;
+ }
+
+ iska matlab hai elemnt scrolling ke waqt viewport ke top per chipak jayega 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Position property</title>
+</head>
+<style>
+
+    .box{
+        width:50px ;
+        height:50px;
+        background-color: firebrick;
+        margin:5px;
+    }
+    #box1{
+        position:fixed;
+    
+    }
+     #box2{
+        position:relative;
+        top:10px;
+        left:50px;
+    
+    }
+     #box3{
+        position:absolute;
+        top:20px;
+    
+    #box9{
+        position:absolute ;
+    }
+    }
+     #box4{
+        position:fixed;
+        right:20px;
+    
+    }
+     #box5{
+        position:sticky;
+       top:0;
+    
+    }
+</style>
+<body>
+
+
+  <div id="box1" class="box">Static</div> 
+  <div id="box2" class="box">relative</div> 
+  <div id="box3" class="box">fixed</div> 
+  <div id="box4" class="box">absolute parent
+    <div id="box9" class="box">
+        absolute child
+  </div>
+  </div> 
+   <div id="box5" class="box">sticky</div>  
+  <div  class="box">box</div>
+   <div  class="box">box</div>
+    <div  class="box">box</div>
+     <div  class="box">box</div>
+</body>
+</html>
